@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-/**
+/** 
  * All the products in the shop. You write the methods marked Task 1.x.
  * Replace each throw line with your code.
  */
