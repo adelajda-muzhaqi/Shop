@@ -102,14 +102,26 @@ public class Inventory {
       products.remove(p);
       return true;
     }
-
-    // Task 1.5  Products with fewer than limit items in stock.
+    
+ // Task 1.5  Products with fewer than limit items in stock.
     public List<Product> lowStock(int limit) {
-        throw new UnsupportedOperationException("Task 1.5");
+        List<Product> result = new ArrayList<>();
+        for (Product p : products) {
+            if (p.getQuantity() < limit) {
+                result.add(p);
+            }
+        }
+        return result;
     }
 
-    // Task 1.5  The product with the lowest price, or null.
+ // Task 1.5  The product with the lowest price, or null.
     public Product cheapest() {
-        throw new UnsupportedOperationException("Task 1.5");
+        Product cheapest = null;
+        for (Product p : products) {
+            if (cheapest == null || p.getPrice() < cheapest.getPrice()) {
+                cheapest = p;
+            }
+        }
+        return cheapest;
     }
 }
